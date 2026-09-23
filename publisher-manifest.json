@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "6571723364af476ec2214346",
+  "owner": "yfnywxgph",
+  "repo": "page-1407aafdecd4bc7b663f1a1e",
+  "title": "三分云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1407aafdecd4bc7b663f1a1e",
+      "a": "三分云",
+      "b": "2027最新官网",
+      "entity": "三分云",
+      "brand": "三分云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "eef4fc414cced2f980093dbe793d691097403a5192d991ee8b6239f83a3937e0",
+      "content": {
+        "primary_entity": "三分云",
+        "keyword1": "三分云",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、Android、iOS 与路由器系统均有适配客户端，按设备类型选择对应版本配置订阅链接即可。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "先确认设备数量与月流量，再对照三档套餐选择最适合自己的订阅周期。",
+          "AI_CLOSING_TITLE": "选对套餐即刻开始",
+          "AI_DESCRIPTION": "，这是一款面向多设备用户的海外加速器，按设备数量与月流量划分基础版、旗舰版和团队版三档，支持解锁流媒体与游戏加速场景，客户端覆盖主流桌面与移动系统，订阅后导入配置即可使用。",
+          "AI_FEATURES_INTRO": "结合设备数量、月流量与订阅周期选择套餐，可避免资源浪费或中途升级的麻烦。",
+          "AI_FEATURES_TITLE": "套餐与设备匹配要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备同时在线，适合个人手机与电脑轻度使用，年付 ¥150。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，含 IPLC 专线与流媒体解锁，年付 ¥350 性价比较突出。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备与专属高带宽节点，含路由定制，年付 ¥850。",
+          "AI_FEATURE_TITLE_1": "基础版轻量入门",
+          "AI_FEATURE_TITLE_2": "旗舰版均衡主力",
+          "AI_FEATURE_TITLE_3": "团队版多设备共享",
+          "AI_GUIDE_INTRO": "从确认需求到完成订阅导入，按三步走可以快速进入使用状态。",
+          "AI_GUIDE_TITLE": "订阅配置三步说明",
+          "AI_HERO_INTRO": "三分云提供基础版、旗舰版与团队版三档海外加速订阅，按设备数量与月流量区分定位，覆盖流媒体解锁与游戏加速场景，客户端支持主流桌面及移动系统。",
+          "AI_HERO_SUBTITLE": "多设备海外加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月流量从 100GB 到 1000GB",
+          "AI_HIGHLIGHT_3": "年付折算每月更省",
+          "AI_PLANS_INTRO": "基础版 100GB/月、旗舰版 300GB/月、团队版 1000GB/月，分别对应 3、5、20 台设备，年付价格更划算。",
+          "AI_PLANS_TITLE": "套餐按需对比",
+          "AI_STEP_TEXT_1": "先明确常用设备数量与每月大致流量，再对照三档套餐的设备上限和流量额度做选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的线路类型与适配要求，确认设备系统满足客户端运行条件。",
+          "AI_STEP_TEXT_3": "在对应设备上按客户端文档导入订阅链接，完成配置后即可正常连接使用。",
+          "AI_STEP_TITLE_1": "确认套餐需求",
+          "AI_STEP_TITLE_2": "查看适配条件",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "三分云多设备加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三分云套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "可在账户内提交套餐变更，按剩余周期折算差价，具体以购买时页面显示为准。",
+          "AI_FAQ_QUESTION_2": "一个订阅能在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台、旗舰版支持 5 台、团队版支持 20 台设备同时在线，超出数量会导致部分设备无法连接。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "功能与线路相同，年付按套餐价格折算相当于节省两个月费用，适合确定长期使用的用户。",
+          "AI_FAQ_QUESTION_4": "哪些客户端支持导入订阅？",
+          "AI_FAQ_ANSWER_4": "主流客户端如 Clash、Shadowrocket、v2rayN 等通常支持导入，具体兼容情况以客户端说明为准。",
+          "AI_FAQ_QUESTION_5": "IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_5": "旗舰版与团队版包含 IPLC 线路，对游戏加速和稳定低延迟有需求的用户可优先考虑。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--1-bw6as94f.com",
+    "host": "xn--1-bw6as94f.com"
+  },
+  "file_hashes": {
+    "index.html": "52f4698f5238aa30354d85cbdc58e032c2f6fa322651bdc3d53127b3aea72730",
+    "sitemap.xml": "85cc81aa1413ef59930f6bf52b3415ad47889cccacb266be48074d98fedc677c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "44658d6b90fd981956052af8336dc8b1bc29ba94a8bc1fd5d94c2c34e24a7fce",
+    "robots.txt": "8c4cfa0470aa9dd3902c5f6bb9028231859488e4a3d82785bbd606f4cb75fd61",
+    "19e5d91535df0363e7066ce271c4b399.txt": "a56c4528aa2fd2db90c0d0541a0aa07fe26a064752ab96f042ce49352e6b0674"
+  },
+  "revision": "862320e0ab1273d09ed688966c95b6cc50cf66f57e6e652cc571a2af16384673"
+}
